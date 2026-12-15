@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+.env
+results*.json
+.coverage
+.pytest_cache/
+Task*-results.json
+Task16-before.json
+Task16-after.json
+Task17-output.json
+*.gguf
+models/
