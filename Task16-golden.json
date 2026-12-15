@@ -1,0 +1,74 @@
+[
+  {
+    "file": "resume_01.pdf",
+    "resume_text": "Avery Example\nData Analyst | avery@example.com\nExperience\nBuilt SQL dashboards for a fictional retailer.\nSkills\nSQL, Python, Tableau\nPage 1 of 2\n\nAvery Example\nData Analyst | avery@example.com\nProjects\nBuilt a sample dashboard with synthetic data.\nEducation\nCertificate in Applied Analytics\nPage 2 of 2\n",
+    "expected_skills": [
+      "SQL",
+      "Python",
+      "Tableau"
+    ]
+  },
+  {
+    "file": "resume_02.pdf",
+    "resume_text": "Blair Example\nBackend Developer | blair@example.com\nExperience\nBuilt a sample inventory API with automated tests.\nSkills\nPython, PostgreSQL, Git\nPage 1 of 1\n",
+    "expected_skills": [
+      "Python",
+      "PostgreSQL",
+      "Git"
+    ]
+  },
+  {
+    "file": "resume_03.pdf",
+    "resume_text": "Casey Example\nUX Designer | casey@example.com\nExperience\nPrototyped a fictional library checkout flow.\nSkills\nFigma, accessibility, usability testing\nPage 1 of 1\n",
+    "expected_skills": [
+      "Figma",
+      "accessibility",
+      "usability testing"
+    ]
+  },
+  {
+    "file": "resume_04.txt",
+    "resume_text": "Devon Example\nSupport Specialist  |  devon@example.com\n\nExperience\nWrote troubleshooting guides for a demo help desk.\n\nSkills\nDocumentation, triage, customer support\nPage 1 of 1\n",
+    "expected_skills": [
+      "Documentation",
+      "triage",
+      "customer support"
+    ]
+  },
+  {
+    "file": "resume_05.txt",
+    "resume_text": "Emery Example\nQA Engineer  |  emery@example.com\n\nExperience\nAutomated regression tests for a sample storefront.\n\nSkills\nPlaywright, pytest, CI\nPage 1 of 1\n",
+    "expected_skills": [
+      "Playwright",
+      "pytest",
+      "CI"
+    ]
+  },
+  {
+    "file": "resume_06.txt",
+    "resume_text": "Finley Example\nTechnical Writer  |  finley@example.com\n\nExperience\nDocumented a mock command-line toolkit.\n\nSkills\nMarkdown, Git, API documentation\nPage 1 of 1\n",
+    "expected_skills": [
+      "Markdown",
+      "Git",
+      "API documentation"
+    ]
+  },
+  {
+    "file": "resume_07.txt",
+    "resume_text": "Gray Example\nProject Coordinator  |  gray@example.com\n\nExperience\nCoordinated milestones for a fictional product launch.\n\nSkills\nScheduling, risk tracking, reporting\nPage 1 of 1\n",
+    "expected_skills": [
+      "Scheduling",
+      "risk tracking",
+      "reporting"
+    ]
+  },
+  {
+    "file": "scanned.pdf",
+    "resume_text": "Harper Example\nOperations Associate\nharper@example.com\nExperience\nReviewed inventory discrepancies in a demo warehouse.\nSkills\nExcel, reporting, inventory controls\n",
+    "expected_skills": [
+      "Excel",
+      "reporting",
+      "inventory controls"
+    ]
+  }
+]
